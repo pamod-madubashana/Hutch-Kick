@@ -10,3 +10,50 @@ status = "released"
 [display]
 featured = false
 order = 4
+
+# Content of the project page on pamod.dev
+[page]
+tagline = "A tray app that keeps a Hutch connection responsive by regularly visiting the Self-care page"
+highlights = [
+  "Pauses when Wi-Fi or internet drops",
+  "Kicks every 20 seconds by default, or at your own interval",
+  "Lives in the system tray",
+]
+
+[[page.screenshots]]
+file = "screenshots/1.png"
+caption = ""
+
+[[page.tabs]]
+title = "Getting started"
+body = """
+1. Launch Hutch-Kick. It appears in the system tray
+2. Click the tray icon to open the control panel
+3. Click **Start** to begin
+4. Use **Kick Now** to trigger a kick at any time
+5. Change the interval in **Advanced Settings**
+"""
+
+[[page.tabs]]
+title = "Features"
+body = """
+- Start and stop from the tray menu
+- Stops automatically when Wi-Fi or internet is lost
+- An always-on-top popover for quick access
+- Real-time Wi-Fi and internet status
+- An activity log of service events
+"""
+
+[[page.tabs.screenshots]]
+file = "screenshots/2.png"
+caption = ""
+
+[[page.tabs.screenshots]]
+file = "screenshots/3.png"
+caption = ""
+
+[[page.tabs]]
+title = "Why it exists"
+body = """
+Internet speed would drop now and then despite a steady signal. Hutch-Kick sends a lightweight request to the Hutch Self-care page to simulate an active session.
+"""
